@@ -1,0 +1,56 @@
+/* Set the page background color and base font. */
+body{
+    background-color:rgb(244, 217, 224);
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+/* Set the first-level heading color and text shadow. */
+h1{
+    color:rgb(242, 126, 161);
+    text-shadow:2px 2px 6px rgb(225, 245, 248);
+
+}
+/* Set the second-level heading color and text shadow. */
+h2{
+    color:rgb(242, 126, 161);
+    text-shadow:2px 2px 6px rgb(225, 245, 248);
+}
+/* Style navigation links when hovered. */
+nav a:hover{
+    color: #c86888;
+    text-decoration: underline;
+}
+/* Limit image width while preserving its aspect ratio. */
+img{
+    max-width:100%;
+    height:auto;
+}
+/* Collapse table borders and set vertical spacing. */
+table{
+    border-collapse: collapse;
+    margin:15px 0;
+}
+/* Set table cell borders and padding. */
+th,td{
+    border:1px solid #c86888;
+    padding:8px 12px;
+}
+/* Set the button's base appearance and cursor. */
+button{
+    padding:6px 12px;
+    background:#f8d7e0;
+    border:1px solid #c86888;
+    border-radius:4px;
+    cursor:pointer;
+}
+/* Change the button background color when hovered. */
+button:hover{
+    background:#f2b9cc;
+}
+/* Set the line height of flower lists. */
+ul{
+    line-height:1.6;
+}
+/* Set spacing between navigation links. */
+nav a{
+    margin-right: 8px;
+}
